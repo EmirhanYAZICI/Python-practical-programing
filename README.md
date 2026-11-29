@@ -26,8 +26,7 @@ Python-practical-programming/
 │   └── hareketsensoru.py
 ├── 04-tansiyon-analiz/
 │   ├── analys.py
-│   ├── tansiyon.xlsx
-│   └── tansiyon_sonuc.xlsx
+│   └── tansiyon.xlsx
 └── README.md
 ```
 
