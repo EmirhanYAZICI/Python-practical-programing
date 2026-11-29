@@ -9,6 +9,7 @@ A collection of small, practical Python projects and data analysis exercises kep
 | 01 | [01-deprem-haritasi](./01-deprem-haritasi) | - |
 | 02 | [02-kalp-krizi-riski-hesaplama](./02-kalp-krizi-riski-hesaplama) | - |
 | 03 | [03-whatsapdan-hareket-algılama-uygulaması](./03-whatsapdan-hareket-algılama-uygulaması) | - |
+| 04 | [04-tansiyon-analiz](./04-tansiyon-analiz) | - |
 
 ## Structure
 
@@ -23,6 +24,10 @@ Python-practical-programming/
 │   └── heart.csv
 ├── 03-whatsapdan-hareket-algılama-uygulaması/
 │   └── hareketsensoru.py
+├── 04-tansiyon-analiz/
+│   ├── analys.py
+│   ├── tansiyon.xlsx
+│   └── tansiyon_sonuc.xlsx
 └── README.md
 ```
 
