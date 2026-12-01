@@ -10,6 +10,7 @@ A collection of small, practical Python projects and data analysis exercises kep
 | 02 | [02-kalp-krizi-riski-hesaplama](./02-kalp-krizi-riski-hesaplama) | - |
 | 03 | [03-whatsapdan-hareket-algılama-uygulaması](./03-whatsapdan-hareket-algılama-uygulaması) | - |
 | 04 | [04-tansiyon-analiz](./04-tansiyon-analiz) | - |
+| 05 | [05-gelecek-tespit](./05-gelecek-tespit) | - |
 
 ## Structure
 
@@ -27,6 +28,8 @@ Python-practical-programming/
 ├── 04-tansiyon-analiz/
 │   ├── analys.py
 │   └── tansiyon.xlsx
+├── 05-gelecek-tespit/
+│   └── lineer_tespit.py
 └── README.md
 ```
 
